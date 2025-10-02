@@ -1,0 +1,20 @@
+"id","siswa_id","mata_pelajaran","nilai"
+1,1,Matematika,85
+2,1,Fisika,90
+3,2,Bahasa Inggris,90
+4,2,Geografi,88
+5,3,Biologi,95
+6,3,Kimia,89
+7,4,Bahasa Inggris,94
+8,4,Sastra,85
+9,5,Sosiologi,80
+10,5,Ekonomi,87
+11,1,Matematika,85
+12,1,Fisika,90
+14,2,Geografi,88
+15,3,Biologi,95
+16,3,Kimia,89
+17,4,Bahasa Inggris,94
+18,4,Sastra,85
+19,5,Sosiologi,80
+20,5,Ekonomi,87
