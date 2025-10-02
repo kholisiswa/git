@@ -30,3 +30,7 @@ CREATE TABLE public.nilai (
 );
 
 ALTER TABLE public.nilai ADD CONSTRAINT nilai_siswa_id_fkey FOREIGN KEY (siswa_id) REFERENCES public.siswa(id);	
+
+DELETE FROM nilai
+WHERE siswa_id = (SELECT id FROM siswa WHERE nama = 'Budi Hartono')
+  AND mata_pelajaran = 'Ekonomi';
